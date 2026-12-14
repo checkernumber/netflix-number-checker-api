@@ -1,34 +1,6 @@
-# CheckNumber Netflix Number Checker API
-> Official integration context generated from the checked API expansion manifest.
+# CheckNumber Netflix Number Checker — historical examples
 
-## Canonical resources
-- [netflix](https://docs.checknumber.ai/netflix-bulk-number-checker)
-- [netflix_email](https://docs.checknumber.ai/netflix-email-checker)
+Historical CheckNumber examples for Netflix Number Checker. No current public API contract is published here. Do not use the old limits or examples as current API instructions.
 
-## Contract facts
-- API base URL: https://api.checknumber.ai
-- Authentication: `X-API-Key` request header
-- API key environment variable: `CHECKNUMBER_API_KEY`
-- Processing mode: async_bulk
-- Current prices are not embedded; use the official pricing page.
-
-## Products
-- `netflix`: Number Checker · input `phone` · fields: number, activated
-- `netflix_email`: Email Checker · input `email` · fields: email, activated
-
-## Safety
-- Process only identifiers you are authorized to verify.
-- Do not expose API keys in browser code or commit secrets.
-- An undetermined result is not a confirmed negative.
-
-Last reviewed: 2026-10-30.
-
-
-## Upload and billing limits verified 2026-10-30
-
-| Task type | Minimum upload | Maximum upload | Minimum billable quantity |
-| --- | ---: | ---: | ---: |
-| `netflix` | 1 | 10,000,000 | 500 |
-| `netflix_email` | 1 | 10,000,000 | 500 |
-
-Upload minimum and minimum billable quantity are different. A smaller accepted upload can still be billed at the stated minimum. Zero means no billing floor. A wholly failed/unprocessed task is not charged a fabricated minimum. Check current account pricing before submitting.
+- Current product information: https://checknumber.ai/products/netflix
+- Public API reference: https://docs.checknumber.ai/

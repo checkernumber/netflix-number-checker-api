@@ -3,10 +3,10 @@
   "brand": "CheckNumber",
   "slug": "netflix-number-checker-api",
   "repository": "checkernumber/netflix-number-checker-api",
-  "description": "Asynchronous file-based Netflix checks.",
+  "description": "Historical CheckNumber examples for Netflix Number Checker. No current public API contract is published here.",
   "official_site": "https://checknumber.ai",
   "landing_page": "https://checknumber.ai/products/netflix",
-  "canonical_docs": "https://docs.checknumber.ai/netflix-bulk-number-checker",
+  "canonical_docs": null,
   "dashboard": "https://platform.checknumber.ai",
   "base_url": "https://api.checknumber.ai",
   "mode": "async",
@@ -14,20 +14,7 @@
     "type": "api_key",
     "header": "X-API-Key"
   },
-  "endpoints": {
-    "create_task": {
-      "method": "POST",
-      "path": "/v1/tasks"
-    },
-    "get_task": {
-      "method": "POST",
-      "path": "/v1/gettasks"
-    },
-    "balance": {
-      "method": "GET",
-      "path": "/v1/balance"
-    }
-  },
+  "endpoints": {},
   "input": {
     "file_format": "text file, one phone number, email address, or username according to service_type per line according to task type"
   },
@@ -35,7 +22,7 @@
     {
       "task_type": "netflix",
       "name": "Number Checker",
-      "doc_slug": "netflix-bulk-number-checker",
+      "doc_slug": null,
       "input_kind": "phone",
       "min_numbers": 1,
       "max_numbers": 10000000,
@@ -45,12 +32,12 @@
       ],
       "product_id": 50,
       "min_billable_numbers": 500,
-      "available": true
+      "status": "historical"
     },
     {
       "task_type": "netflix_email",
       "name": "Email Checker",
-      "doc_slug": "netflix-email-checker",
+      "doc_slug": null,
       "input_kind": "email",
       "min_numbers": 1,
       "max_numbers": 10000000,
@@ -60,11 +47,12 @@
       ],
       "product_id": 4,
       "min_billable_numbers": 500,
-      "available": true
+      "status": "historical"
     }
   ],
   "pricing_url": "https://checknumber.ai/pricing",
   "maintainer": "CheckNumber",
   "license": "MIT",
-  "last_reviewed": "2026-10-30"
+  "last_reviewed": "2026-12-14",
+  "status": "historical"
 }
